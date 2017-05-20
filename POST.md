@@ -1,8 +1,9 @@
-A POST request to /api/VesselsApi/ requires a JSON object representing a new ship. The ship object should be an array of objects, each with a "name" and "value" property. 
+A POST request to /api/VesselsApi/ requires a JSON array object representing a new ship to be the body of the request. The ship object should be an array of objects, each with a "name" and "value" property. 
 
 An example array is below:
 
-[
+`
+    [
            {
 		"name": "Name",
 		"value": "Enterprise"
@@ -49,4 +50,5 @@ An example array is below:
 		"name": "CurrentOrders",
 		"value": "Patrol eastern seaboard"
 	}
-]
+    ]
+`
