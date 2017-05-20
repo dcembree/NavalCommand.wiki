@@ -1,0 +1,3 @@
+The GET call to /api/VesselsApi/ returns XML representing all active vessels in the database. An "active" vessel has the "DeploymentStatus" property set to one of the following: "Completed", "Christened", "Deployed", "OnManeuvers", "InAction" or "DryDock". Other values include "Planned", "UnderConstruction", "Sunk" and "Decommissioned". 
+
+The GET call to /api/VesselsApi/[ship id] returns a single ship specified by the [ship id].
