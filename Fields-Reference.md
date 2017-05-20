@@ -42,7 +42,9 @@ The current operational status of the ship. This value determines if the ship is
 + OnManeuvers
 + InAction
 + DryDock
+
 Other values include:
+
 + Planned
 + Sunk
 + Decommissioned
